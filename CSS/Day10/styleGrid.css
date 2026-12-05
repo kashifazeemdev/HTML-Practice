@@ -10,6 +10,7 @@
     /*row-gap: 10px;
     column-gap: 10px;*/
     grid-gap: 10px 30px;
+    justify-items: center;
 
 }
 
@@ -19,4 +20,16 @@
     background-color: greenyellow;
     border: 2px solid black;
     text-align: center;
+}
+
+.one {
+     /*grid-column-start: 1;
+    grid-column-end: 3;*/
+    grid-column: 1/4 ;
+}
+
+.two {
+    /*grid-row-start: 1;
+    grid-row-end: 3;*/
+    grid-row: 1/span 3;
 }
