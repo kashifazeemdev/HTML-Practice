@@ -1,0 +1,85 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+h1, h3{
+     color: #b92b27;
+}
+#login
+{
+    background-color:white;
+}
+#signup {
+    color: white;
+    background-color: rgb(182, 33, 33);
+}
+.upvote {
+     color: black;
+     background-color: green;
+
+}
+#myid { /*This is Practice Qs*/
+    color: blueviolet;
+    background-color: antiquewhite;
+}
+/*using Desendent selestor*/
+p a {
+    color: goldenrod ;
+    background-color: rgb(9, 135, 245);
+}
+nav ul li a {      /*for navigation use */
+    color: rgb(121, 26, 58);
+    background-color: gray;
+
+}
+div > input { /*Using child combinator */
+    background-color: darksalmon;
+}
+/*Using attribute selector*/
+input[type="text"] {
+    color: red;
+}
+
+input[type="password"] {
+    color: blue;
+}
+
+input[type] {
+     background-color: aqua;
+}
+/*Using Pesudo code*/
+button:hover {
+    color: white;
+    background-color: black;
+}
+/*Using hover*/
+h3:hover {
+    text-decoration: overline;
+}
+/*Using Active*/
+button:active{
+    background-color: hotpink;
+    color: black;
+}
+p:active {
+    font-weight: bolder;
+    color: greenyellow;
+}
+/*Using Checked*/
+input[type="radio"]:checked + label {
+    color: red;
+    font-weight: bolder;
+}
+/*Using nth-of-type*/
+div:nth-of-type(1n) {
+    background-color: goldenrod;
+}
+/*Using cascading property,the last property applied on all*/
+h3 {
+    background-color: red;
+}
+h3 {
+    background-color: blue;
+}
+h3 {
+    background-color: green;
+}
