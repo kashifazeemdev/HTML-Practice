@@ -1,0 +1,43 @@
+section {
+    margin-top: 100px;
+}
+ div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px auto;
+    box-shadow: 2px 2px 8px yellow; /*Using box shaddow property*/
+}
+div:nth-of-type(2n) {
+    background-color: #f7db6a;
+}
+
+div:nth-of-type(3n) {
+    background-color: #ebb02d;
+}
+
+/*Using Tranfroms*/
+#one {
+    transform: rotate(45deg);
+}
+
+/*Using scale property*/
+#two {
+    transform: scale(0.5, 2)
+   
+}
+
+/*Using Translate property*/
+#three {
+    transform:translatex(-100px) 
+}
+
+#four {
+    transform:skew(30deg) 
+}
+
+#five {
+    transform: rotate(30deg) translateX(150px) ;
+    
+
